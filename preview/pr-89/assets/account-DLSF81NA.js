@@ -1,0 +1,1 @@
+import{D as e,c as t}from"./index-DrtwJjp9.js";var n=e(()=>{var e;let n=t();return n.isLoggedIn&&n.user?(e=n.user,{uid:e.id,name:e.minecraft?.username||e.username,avatar:e.avatar||null,role:e.is_staff&&e.is_active!==!1?`admin`:`user`}):null}),r=e(()=>!!n.value),i=e(()=>t().isStaff);export{i as n,r,n as t};
