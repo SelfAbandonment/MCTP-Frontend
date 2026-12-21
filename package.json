@@ -18,13 +18,13 @@
     "lint:check": "eslint . --ext .vue,.js,.jsx,.mjs"
   },
   "dependencies": {
-    "@fontsource/vt323": "^5.2.5",
-    "axios": "^1.15.0",
-    "gsap": "^3.15.0",
-    "pinia": "^4.1.0",
+    "@fontsource/vt323": "^5.3.1",
+    "axios": "^1.22.0",
+    "gsap": "^3.15.1",
+    "pinia": "^4.1.1",
     "three": "^0.187.0",
-    "vue": "^3.5.32",
-    "vue-router": "^5.4.0"
+    "vue": "^3.5.47",
+    "vue-router": "^5.7.5"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.10",
